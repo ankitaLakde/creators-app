@@ -1,0 +1,15 @@
+.card { position: fixed; top: 24px; right: 25px; z-index: 15; width: 358px; max-width: calc(100vw - 32px); padding: 15px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 12px 32px rgb(24 23 31 / .16); animation: pop .25s ease-out; }
+.top { display: grid; grid-template-columns: 40px 1fr 16px; gap: 12px; }
+.avatar { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--lavender); color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.card h2 { margin-top: 1px; font-size: 15px; line-height: 20px; font-weight: 600; }
+.soon, .live { color: var(--grey); font-size: 11px; line-height: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; }
+.live { display: flex; align-items: center; gap: 5px; color: #b42d31; }
+.live i { width: 8px; height: 8px; border-radius: 50%; background: #d13438; }
+.meta { margin-top: 3px; color: var(--grey); font-size: 12px; line-height: 16px; }
+.close { display: grid; place-items: center; align-self: start; width: 24px; height: 24px; margin: -1px -4px 0; color: var(--grey); }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.actions button { display: flex; align-items: center; justify-content: center; gap: 8px; height: 34px; border: 1px solid var(--line); border-radius: 10px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.actions button:hover { background: #f7f7fa; }
+.actions .dark, .actions .dark:hover { border-color: var(--ink); background: var(--ink); color: #fff; }
+.actions .red, .actions .red:hover { border-color: var(--red-btn); background: var(--red-btn); color: #fff; }
+@media (max-width: 1023px) { .card { top: 68px; right: 16px; } }

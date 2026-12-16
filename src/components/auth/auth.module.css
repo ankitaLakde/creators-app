@@ -1,0 +1,42 @@
+.wrap { position: fixed; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr); overflow-y: auto; padding: 24px 16px; }
+.card { width: 100%; max-width: 560px; margin: auto; border: 1px solid var(--line); border-radius: 24px; background: #fff; box-shadow: 0 8px 20px -4px rgb(24 23 31 / .1); color: var(--ink-2); animation: pop .2s ease-out; }
+.card > form { display: flex; flex-direction: column; gap: 24px; padding: 48px 48px 32px; }
+.card > form:only-child:not(:has(.mark)) { padding-bottom: 48px; }
+.mark { width: 72px; height: 72px; margin: 0 auto; border-radius: 50%; background: conic-gradient(#ebebeb 25%, #fafafa 0 50%, #ebebeb 0 75%, #fafafa 0) 0 0 / 11px 11px; }
+.welcome { text-align: center; }
+.welcome h1 { font-size: 20px; line-height: 28px; font-weight: 600; }
+.welcome p, .heading p { margin-top: 4px; color: var(--grey); font-size: 16px; line-height: 24px; overflow-wrap: anywhere; }
+.labelRow { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; line-height: 24px; font-weight: 600; }
+.labelRow button { display: flex; align-items: center; gap: 6px; color: var(--grey); font-weight: 600; }
+.labelRow svg { color: var(--ink-2); }
+.labelRow button:hover { color: var(--ink); }
+.social { display: grid; gap: 12px; padding: 32px 48px 48px; border-top: 1px solid #f0eff2; }
+.social button { display: flex; align-items: center; justify-content: center; gap: 10px; height: 42px; border: 1px solid var(--line); border-radius: 12px; background: #fafaf9; font-size: 16px; font-weight: 600; transition: background .15s; }
+.social button:hover { background: #f3f2f0; }
+.social button svg[fill] { color: #000; }
+.social p { color: var(--grey); font-size: 13px; text-align: center; }
+.back { display: grid; place-items: center start; width: 32px; height: 16px; color: var(--grey); }
+.emailBox { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 8px 16px; border-radius: 8px; background: var(--stone); font-size: 16px; line-height: 24px; }
+.emailBox span { overflow: hidden; text-overflow: ellipsis; }
+.emailBox button, .forgot { color: var(--ink); font-size: 16px; line-height: 24px; font-weight: 600; }
+.emailBox button:hover, .forgot:hover, .resend button:hover { text-decoration: underline; }
+.heading h1 { font-size: 18px; line-height: 28px; font-weight: 500; }
+.forgot { display: block; margin: 8px 0 0 auto; }
+.hint, .under { margin-top: 12px; color: #6b6b74; font: 400 12px/15px var(--inter); }
+.under p { white-space: nowrap; }
+.underTight { margin-top: 8px; }
+.resend { color: var(--grey); font-size: 13px; line-height: 16px; }
+.resend b { color: var(--ink-2); font-weight: 400; }
+.center { text-align: center; }
+.otp { display: flex; justify-content: space-between; gap: 8px; }
+.otp input { width: 56px; min-width: 0; height: 56px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font-size: 20px; font-weight: 500; text-align: center; }
+.otp input:focus { outline: none; border-color: var(--ink-2); }
+.otp input[aria-invalid] { border-color: #d13438; box-shadow: 0 0 0 .5px #d13438; color: #d13438; }
+@media (max-width: 560px) {
+  .under p { white-space: normal; }
+  .card > form { padding: 32px 20px 24px; gap: 20px; }
+  .card > form:only-child:not(:has(.mark)) { padding-bottom: 32px; }
+  .social { padding: 24px 20px 32px; }
+  .labelRow { font-size: 15px; }
+  .otp input { height: 52px; }
+}

@@ -1,0 +1,47 @@
+.panel { display: flex; flex-direction: column; min-height: 100%; padding: 28px; }
+.panelTop { display: grid; grid-template-columns: 52px 1fr 24px; gap: 14px; padding-bottom: 19px; border-bottom: 1px solid #ebe9ee; }
+.panelTop > span { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--lavender); font-size: 18px; font-weight: 600; }
+.panelTop h2 { font-size: 19px; line-height: 25px; font-weight: 600; }
+.panelTop p { margin-top: 2px; color: var(--grey); font-size: 13px; line-height: 20px; }
+.panelTop div div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.panelTop em { height: 22px; padding: 0 10px; border-radius: 11px; background: var(--lavender); color: var(--ink-2); font-size: 11px; line-height: 22px; font-style: normal; font-weight: 500; }
+.panelTop button { display: grid; place-items: center; align-self: start; width: 24px; height: 24px; }
+.facts { display: grid; gap: 12px; margin-top: 20px; }
+.facts > div { position: relative; min-height: 36px; padding-left: 44px; }
+.facts i { position: absolute; top: 1px; left: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--lavender); color: var(--ink-2); }
+.facts dt { color: var(--grey); font-size: 12px; line-height: 16px; }
+.facts dd { margin-top: 1px; font-size: 14px; line-height: 20px; font-weight: 600; }
+.facts .note { margin-top: 2px; color: #77777f; font-size: 12px; line-height: 17px; font-weight: 400; }
+.message { margin-top: 20px; padding: 14px 16px 15px; border-radius: 12px; background: var(--lavender); color: var(--ink-2); }
+.message p { font-size: 12px; line-height: 16px; font-weight: 500; }
+.message blockquote { margin: 8px 0 0; font-size: 14px; line-height: 21px; }
+.panel footer { display: flex; justify-content: flex-end; gap: 10px; margin: auto -0px 0; padding-top: 17px; border-top: 1px solid #ebe9ee; }
+.message + footer { margin-top: auto; }
+
+.decline { position: relative; padding: 28px; }
+.x { position: absolute; top: 38px; right: 24px; display: grid; place-items: center; width: 24px; height: 24px; }
+.decline h2 { padding-right: 32px; font-size: 19px; line-height: 25px; font-weight: 600; }
+.sub { margin-top: 1px; color: var(--grey); font-size: 13px; line-height: 20px; }
+.decline legend, .msgLabel { display: block; padding: 0; color: var(--ink-2); font-size: 14px; line-height: 20px; font-weight: 600; }
+.decline fieldset { margin-top: 15px; }
+.pills { display: flex; flex-wrap: wrap; gap: 9px 8px; margin-top: 6px; }
+.pills label { height: 33px; padding: 0 12px; border: 1px solid var(--line); border-radius: 17px; color: var(--ink-2); font-size: 13px; line-height: 31px; font-weight: 500; cursor: pointer; }
+.pills label:hover { background: #f7f7fa; }
+.pills label:has(:checked) { border-color: var(--ink); background: var(--ink); color: #fff; }
+.pills label:has(:focus-visible) { outline: 2px solid #7c5cff; outline-offset: 2px; }
+.msgLabel { margin-top: 17px; }
+.msgLabel span { margin-left: 3px; color: var(--grey); font-weight: 400; }
+.help { margin-top: 4px; color: var(--grey); font-size: 12px; line-height: 18px; }
+.area { position: relative; margin-top: 5px; border: 2px solid var(--line); border-radius: 12px; }
+.area:focus-within { border-color: var(--ink); }
+.area textarea { display: block; width: 100%; height: 87px; padding: 11px 16px 26px; resize: none; border: 0; border-radius: 12px; outline: none; font-size: 14px; line-height: 21px; }
+.area textarea::placeholder { color: #9c9ca4; }
+.area span { position: absolute; right: 14px; bottom: 7px; color: var(--grey-2); font-size: 12px; line-height: 18px; background: #fff; }
+.check { display: flex; gap: 10px; margin-top: 17px; font-size: 14px; line-height: 20px; font-weight: 500; cursor: pointer; }
+.check i { display: grid; place-items: center; flex: 0 0 18px; height: 18px; margin-top: 1px; border: 1px solid #cfccd5; border-radius: 5px; color: transparent; }
+.check input:checked + i { border-color: var(--ink); background: var(--ink); color: #fff; }
+.check input:focus-visible + i { outline: 2px solid #7c5cff; outline-offset: 2px; }
+.check small { display: block; color: var(--grey); font-size: 12.5px; line-height: 18px; font-weight: 400; }
+.refund { display: flex; align-items: center; gap: 8px; min-height: 36px; margin-top: 18px; padding: 8px 12px; border-radius: 10px; background: var(--lavender); color: var(--ink-2); font-size: 13px; }
+.decline footer { display: flex; justify-content: flex-end; gap: 10px; margin-top: 19px; }
+@media (max-width: 480px) { .panel, .decline { padding: 22px 18px; } .decline footer > button, .panel footer > button { flex: 1; } }

@@ -1,0 +1,15 @@
+.title { font-size: 24px; line-height: 32px; font-weight: 600; }
+.text { margin-top: 23px; color: var(--grey); font-size: 14px; line-height: 20px; }
+.small { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 23px; }
+.large { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.small > div, .large > div { border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.small > div { height: 110px; }
+.large > div { height: 380px; }
+.small i, .small b, .large i { display: block; border-radius: 5px; background: #e2dfe8; }
+.small i { width: 90px; max-width: 60%; height: 10px; background: #d7d6ce; }
+.small b { width: 60px; height: 22px; margin-top: 10px; border-radius: 7px; }
+.large i { width: 220px; max-width: 45%; height: 10px; margin-bottom: 12px; }
+.large i:nth-child(odd) { width: 320px; max-width: 65%; }
+.large i:first-child { background: #d7d6ce; }
+@media (max-width: 900px) { .small { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .large { grid-template-columns: minmax(0, 1fr); } .large > div { height: 220px; } }

@@ -1,0 +1,12 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid transparent; font-weight: 600; white-space: nowrap; transition: background .12s, border-color .12s; }
+.sm { height: 34px; padding: 0 14px; border-radius: 10px; font-size: 13px; }
+.md { height: 41px; padding: 0 18px; border-radius: 10px; font-size: 14px; }
+.light { border-color: var(--line); background: #fff; color: var(--ink); }
+.light:hover { background: #f7f7fa; }
+.dark { background: var(--ink); color: #fff; }
+.dark:hover { background: #2d2b38; }
+.red { background: var(--red-btn); color: #fff; }
+.red:hover { background: #c93c3c; }
+.outline-red { border-color: var(--red-btn); background: #fff; color: #cf3a3e; }
+.outline-red:hover { background: #fff5f5; }
+.button:disabled { border-color: transparent; background: #ebeae7; color: #a19f9c; }
