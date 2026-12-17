@@ -2,6 +2,10 @@
 
 A Next.js build of the Figma assignment: creator registration and login, website setup, availability and bookings.
 
+**Live demo:** https://creators-app-blue.vercel.app
+
+**All screens:** https://creators-app-blue.vercel.app/screens
+
 ## Run it
 
 ```bash
